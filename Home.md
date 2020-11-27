@@ -1,1 +1,3 @@
-Welcome to the repo1 wiki!
+https://sssbog.github.io/repo1/
+
+[https://sssbog.github.io/repo1/]
